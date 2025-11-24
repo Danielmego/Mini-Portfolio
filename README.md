@@ -10,3 +10,6 @@ python app.py
 python3 app.py
 
 Example interaction:
+Welcome to my Python program!
+How many sales did you complete today? 5
+You are on track to complete 35.0 sales this week
